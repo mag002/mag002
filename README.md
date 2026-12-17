@@ -9,7 +9,7 @@
 
 ### 👨‍💻 About Me
 
-- 💻 6+ years of experience in software engineering
+- 💻 10+ years of experience in software engineering
 - 🧠 Passionate about frontend architecture, accessibility, and performance optimization
 - 🧪 Advocate for automated testing, CI/CD, and a11y
 - 💬 Ask me about: **ReactJS**, **TypeScript**, **NodeJS**, **GraphQL**, **WebRTC**, and **Prisma**
